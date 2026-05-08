@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Task Tracker",
+    "slug": "task-tracker-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tasktracker.mobile"
+    },
+    "android": {
+      "package": "com.tasktracker.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
